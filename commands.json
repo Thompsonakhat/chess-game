@@ -1,0 +1,38 @@
+[
+  {
+    "name": "challenge",
+    "file": "src/commands/challenge.js"
+  },
+  {
+    "name": "games",
+    "file": "src/commands/games.js"
+  },
+  {
+    "name": "help",
+    "file": "src/commands/help.js"
+  },
+  {
+    "name": "history",
+    "file": "src/commands/history.js"
+  },
+  {
+    "name": "newgame",
+    "file": "src/commands/newgame.js"
+  },
+  {
+    "name": "play",
+    "file": "src/commands/play.js"
+  },
+  {
+    "name": "resign",
+    "file": "src/commands/resign.js"
+  },
+  {
+    "name": "start",
+    "file": "src/commands/start.js"
+  },
+  {
+    "name": "stats",
+    "file": "src/commands/stats.js"
+  }
+]
